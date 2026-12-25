@@ -9,6 +9,6 @@ It's for offering basic understanding about pumpfun on evm.
 ### If you face difficulty or issues when you use it, feel free to reach out
 
 ### Contact Information
-- Telegram: https://t.me/DevCutup
-- Whatsapp: https://wa.me/13137423660
-- Twitter: https://x.com/devcutup
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
